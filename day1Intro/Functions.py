@@ -3,7 +3,7 @@
 # def function(): Syntax
 
 def hello():
-     print("hello Wolrd")
+     print("hello Kiruba , Welcome to Project")
 
 # Calling the Function
 
